@@ -122,11 +122,11 @@ If you find this research helpful or build upon our findings, please cite the pr
 
 ```bibtex
 @misc{transcend2026,
-  author = {Your Name},
+  author = {Muhammad Bilal},
   title = {Transcend (CNNs vs VITs): A Comparative Study of Overfitting and Inductive Bias in Indoor Scene Recognition},
   year = {2026},
   publisher = {GitHub},
   journal = {GitHub Repository},
-  howpublished = {\url{https://github.com/yourusername/transcend-cnn-vs-vits}}
+  howpublished = {\url{https://github.com/BilalAntall/transcend-cnn-vs-vits}}
 }
 ```
